@@ -1,0 +1,7 @@
+C:\Users\HP\source\repos\Number Range Checker\bin\Debug\Number Range Checker.exe.config
+C:\Users\HP\source\repos\Number Range Checker\bin\Debug\Number Range Checker.exe
+C:\Users\HP\source\repos\Number Range Checker\bin\Debug\Number Range Checker.pdb
+C:\Users\HP\source\repos\Number Range Checker\obj\Debug\Number Range Checker.csproj.AssemblyReference.cache
+C:\Users\HP\source\repos\Number Range Checker\obj\Debug\Number Range Checker.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\Number Range Checker\obj\Debug\Number Range Checker.exe
+C:\Users\HP\source\repos\Number Range Checker\obj\Debug\Number Range Checker.pdb
